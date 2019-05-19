@@ -1,0 +1,15 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: MECHANT
+  servlet:
+    multipart:
+      max-file-size: 2000MB
+      max-request-size: 2500MB
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8080/eureka
+
+gao: ceshi
