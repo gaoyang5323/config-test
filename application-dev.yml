@@ -12,4 +12,4 @@ eureka:
     service-url:
       defaultZone: http://localhost:8080/eureka
 
-gao: ceshi
+gao: dev
